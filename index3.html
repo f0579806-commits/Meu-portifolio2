@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vortex Motors | Veículos Premium</title>
+
+    <link rel="stylesheet" href=".//estilo3.css">
+</head>
+
+<body>
+
+    <!-- ================= MENU ================= -->
+
+    <header>
+
+        <div class="logo">
+            VORTEX<span>.</span>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#veiculos">Veículos</a>
+            <a href="#ofertas">Ofertas</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <a href="#veiculos" class="btn-menu">
+            Comprar veículo
+        </a>
+
+    </header>
+
+
+    <!-- ================= INÍCIO ================= -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <p class="subtitle">
+                VORTEX MOTORS
+            </p>
+
+            <h1>
+                ENCONTRE O CARRO
+                <span>DOS SEUS SONHOS.</span>
+            </h1>
+
+            <p>
+                Veículos esportivos, premium e exclusivos,
+                selecionados para quem não aceita o comum.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#veiculos" class="btn-primary">
+                    Ver veículos
+                </a>
+
+                <a href="#ofertas" class="btn-secondary">
+                    Ver ofertas
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= VEÍCULOS ================= -->
+
+    <section id="veiculos" class="section">
+
+        <div class="section-title">
+
+            <p>NOSSO ESTOQUE</p>
+
+            <h2>
+                ESCOLHA SEU
+                <span>VEÍCULO</span>
+            </h2>
+
+        </div>
+
+
+        <div class="filters">
+
+            <input
+                type="text"
+                id="searchCar"
+                placeholder="Pesquisar veículo..."
+            >
+
+            <select id="categoryFilter">
+
+                <option value="todos">
+                    Todos
+                </option>
+
+                <option value="esportivo">
+                    Esportivos
+                </option>
+
+                <option value="premium">
+                    Premium
+                </option>
+
+                <option value="luxo">
+                    Luxo
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="cars" id="carsContainer">
+
+
+            <!-- CARRO 1 -->
+
+            <div class="car-card" data-category="esportivo">
+
+                <div class="car-image">
+
+                    <span class="car-tag">
+                        DESTAQUE
+                    </span>
+
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80">
+
+                </div>
+
+                <div class="car-info">
+
+                    <p>
+                        2024 • AUTOMÁTICO • GASOLINA
+                    </p>
+
+                    <h3>
+                        Porsche 911 Carrera
+                    </h3>
+
+                    <div class="car-details">
+                        3.0 Turbo • 450 cv
+                    </div>
+
+                    <strong>
+                        R$ 899.900
+                    </strong>
+
+                    <button
+                        class="buy-button"
+                        onclick="openPurchase('Porsche 911 Carrera', 'R$ 899.900')"
+                    >
+                        Tenho interesse
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARRO 2 -->
+
+            <div class="car-card" data-category="premium">
+
+                <div class="car-image">
+
+                    <span class="car-tag">
+                        OFERTA
+                    </span>
+
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=80">
+
+                </div>
+
+                <div class="car-info">
+
+                    <p>
+                        2023 • AUTOMÁTICO • GASOLINA
+                    </p>
+
+                    <h3>
+                        BMW M4 Competition
+                    </h3>
+
+                    <div class="car-details">
+                        3.0 Turbo • 510 cv
+                    </div>
+
+                    <strong>
+                        R$ 759.900
+                    </strong>
+
+                    <button
+                        class="buy-button"
+                        onclick="openPurchase('BMW M4 Competition', 'R$ 759.900')"
+                    >
+                        Tenho interesse
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARRO 3 -->
+
+            <div class="car-card" data-category="luxo">
+
+                <div class="car-image">
+
+                    <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=1000&q=80">
+
+                </div>
+
+                <div class="car-info">
+
+                    <p>
+                        2024 • AUTOMÁTICO • GASOLINA
+                    </p>
+
+                    <h3>
+                        Audi RS5
+                    </h3>
+
+                    <div class="car-details">
+                        2.9 V6 Turbo • 450 cv
+                    </div>
+
+                    <strong>
+                        R$ 699.900
+                    </strong>
+
+                    <button
+                        class="buy-button"
+                        onclick="openPurchase('Audi RS5', 'R$ 699.900')"
+                    >
+                        Tenho interesse
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARRO 4 -->
+
+            <div class="car-card" data-category="esportivo">
+
+                <div class="car-image">
+
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1000&q=80">
+
+                </div>
+
+                <div class="car-info">
+
+                    <p>
+                        2024 • AUTOMÁTICO • GASOLINA
+                    </p>
+
+                    <h3>
+                        Mercedes-AMG GT
+                    </h3>
+
+                    <div class="car-details">
+                        4.0 V8 • 585 cv
+                    </div>
+
+                    <strong>
+                        R$ 1.199.900
+                    </strong>
+
+                    <button
+                        class="buy-button"
+                        onclick="openPurchase('Mercedes-AMG GT', 'R$ 1.199.900')"
+                    >
+                        Tenho interesse
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OFERTAS ================= -->
+
+    <section id="ofertas" class="offers">
+
+        <div class="offer-content">
+
+            <p>
+                OFERTA VORTEX
+            </p>
+
+            <h2>
+                CONDIÇÕES
+                <span>EXCLUSIVAS.</span>
+            </h2>
+
+            <p>
+                Consulte nossas condições especiais para
+                financiamento, troca e compra à vista.
+            </p>
+
+            <a href="#veiculos" class="btn-primary">
+                Conferir ofertas
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= BENEFÍCIOS ================= -->
+
+    <section class="section benefits">
+
+        <div class="section-title">
+
+            <p>
+                POR QUE A VORTEX?
+            </p>
+
+            <h2>
+                COMPRE COM
+                <span>CONFIANÇA.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="benefit-grid">
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    ✓
+                </div>
+
+                <h3>
+                    Veículos selecionados
+                </h3>
+
+                <p>
+                    Trabalhamos com veículos escolhidos
+                    para garantir qualidade e procedência.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    $
+                </div>
+
+                <h3>
+                    Melhores condições
+                </h3>
+
+                <p>
+                    Consulte nossas opções de pagamento
+                    e financiamento.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    ★
+                </div>
+
+                <h3>
+                    Atendimento premium
+                </h3>
+
+                <p>
+                    Nossa equipe acompanha você durante
+                    todo o processo de compra.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-card">
+
+                <div class="benefit-icon">
+                    ♢
+                </div>
+
+                <h3>
+                    Compra segura
+                </h3>
+
+                <p>
+                    Transparência em todas as etapas
+                    da negociação.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SOBRE ================= -->
+
+    <section id="sobre" class="section about">
+
+        <div class="section-title">
+
+            <p>
+                SOBRE NÓS
+            </p>
+
+            <h2>
+                SOMOS A
+                <span>VORTEX.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <div>
+
+                <h3>
+                    Mais que uma concessionária.
+                </h3>
+
+                <p>
+                    A Vortex Motors nasceu para proporcionar
+                    uma experiência diferente na compra de
+                    veículos premium e esportivos.
+                </p>
+
+                <p>
+                    Nosso objetivo é unir veículos exclusivos,
+                    atendimento de qualidade e uma experiência
+                    simples e transparente.
+                </p>
+
+            </div>
+
+
+            <div class="numbers">
+
+                <div>
+                    <strong>500+</strong>
+                    <p>Veículos vendidos</p>
+                </div>
+
+                <div>
+                    <strong>300+</strong>
+                    <p>Clientes</p>
+                </div>
+
+                <div>
+                    <strong>10+</strong>
+                    <p>Anos de experiência</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTATO ================= -->
+
+    <section id="contato" class="section contact">
+
+        <div class="section-title">
+
+            <p>
+                FALE CONOSCO
+            </p>
+
+            <h2>
+                ENTRE EM
+                <span>CONTATO.</span>
+            </h2>
+
+        </div>
+
+
+        <div class="contact-content">
+
+            <div class="contact-info">
+
+                <h3>
+                    Vamos conversar?
+                </h3>
+
+                <p>
+                    Quer comprar um veículo ou tirar
+                    alguma dúvida? Envie uma mensagem.
+                </p>
+
+                <p>
+                    📱 WhatsApp: (11) 99999-9999
+                </p>
+
+                <p>
+                    📧 contato@vortexmotors.com
+                </p>
+
+                <p>
+                    📍 São Paulo - SP
+                </p>
+
+            </div>
+
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    placeholder="Nome"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="E-mail"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    placeholder="Telefone"
+                    required
+                >
+
+                <textarea
+                    placeholder="Como podemos ajudar?"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Enviar mensagem
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MODAL DE COMPRA ================= -->
+
+    <div id="purchaseModal" class="modal">
+
+        <div class="modal-content">
+
+            <button
+                class="close-modal"
+                onclick="closePurchase()"
+            >
+                ×
+            </button>
+
+            <p class="modal-subtitle">
+                VORTEX MOTORS
+            </p>
+
+            <h2>
+                TENHO <span>INTERESSE</span>
+            </h2>
+
+            <p class="selected-car">
+                Veículo:
+                <strong id="selectedCar">
+                    -
+                </strong>
+            </p>
+
+            <p class="selected-price">
+                Valor:
+                <strong id="selectedPrice">
+                    -
+                </strong>
+            </p>
+
+
+            <form id="purchaseForm">
+
+                <input
+                    type="text"
+                    id="buyerName"
+                    placeholder="Seu nome"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="buyerPhone"
+                    placeholder="Seu telefone"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="buyerEmail"
+                    placeholder="Seu e-mail"
+                    required
+                >
+
+                <select id="paymentMethod" required>
+
+                    <option value="">
+                        Forma de pagamento
+                    </option>
+
+                    <option>
+                        À vista
+                    </option>
+
+                    <option>
+                        Financiamento
+                    </option>
+
+                    <option>
+                        Consórcio
+                    </option>
+
+                </select>
+
+                <button type="submit">
+                    Solicitar compra
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer>
+
+        <div class="logo">
+            VORTEX<span>.</span>
+        </div>
+
+        <p>
+            © 2026 Vortex Motors. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
